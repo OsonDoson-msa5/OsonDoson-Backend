@@ -7,7 +7,7 @@ USE osondoson;
 -- 1. users (사용자)
 CREATE TABLE IF NOT EXISTS users (
     `id`              BIGINT                             NOT NULL AUTO_INCREMENT PRIMARY KEY
-    , `email`         VARCHAR(100)                       NOT NULL UNIQUE
+    , `email`         VARCHAR(100)                       NOT NULL
     , `password`      VARCHAR(255) COLLATE utf8mb4_bin   NOT NULL COMMENT '소셜 로그인 유저는 임의의 해시값 넣을 것'
     , `user_name`     VARCHAR(50)                        NOT NULL
     , `provider`      VARCHAR(10)                        NOT NULL DEFAULT 'NONE'

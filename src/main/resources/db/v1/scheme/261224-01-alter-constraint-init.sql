@@ -1,5 +1,15 @@
 USE osondoson;
 
+-- ==========================================
+-- 1. UNIQUE 제약조건 설정
+-- ==========================================
+ALTER TABLE users
+    ADD CONSTRAINT uk_users_email UNIQUE (`email`);
+
+-- ==========================================
+-- 2. FOREIGN KEY 제약조건 설정
+-- ==========================================
+
 -- 2. homes -> users
 ALTER TABLE homes
     ADD CONSTRAINT fk_homes_user
