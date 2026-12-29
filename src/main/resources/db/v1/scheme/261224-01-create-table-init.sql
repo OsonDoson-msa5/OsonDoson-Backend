@@ -144,7 +144,6 @@ CREATE TABLE IF NOT EXISTS auth_sessions (
     , `remember_me`   BOOLEAN                          NOT NULL DEFAULT FALSE
     , `token_version` INT                              NOT NULL DEFAULT 0
     , `expires_at`    DATETIME                         NOT NULL
-    , `revoked_at`    DATETIME                         NULL
     , `created_at`    DATETIME                         NOT NULL DEFAULT CURRENT_TIMESTAMP
     , `updated_at`    DATETIME                         NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
     , `deleted_at`    DATETIME                         NULL
