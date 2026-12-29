@@ -133,3 +133,19 @@ CREATE TABLE IF NOT EXISTS alerts (
     , `updated_at` DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
     , `deleted_at` DATETIME     NULL
     );
+
+-- 11. auth_sessions (기기별 인증 세션)
+CREATE TABLE IF NOT EXISTS auth_sessions (
+    `id`              BIGINT                           AUTO_INCREMENT PRIMARY KEY
+    , `user_id`       BIGINT                           NOT NULL
+    , `profile_id`    BIGINT                           NULL
+    , `refresh_token` VARCHAR(255) COLLATE utf8mb4_bin NOT NULL
+    , `device_name`   VARCHAR(100)                     NULL
+    , `remember_me`   BOOLEAN                          NOT NULL DEFAULT FALSE
+    , `token_version` INT                              NOT NULL DEFAULT 0
+    , `expires_at`    DATETIME                         NOT NULL
+    , `revoked_at`    DATETIME                         NULL
+    , `created_at`    DATETIME                         NOT NULL DEFAULT CURRENT_TIMESTAMP
+    , `updated_at`    DATETIME                         NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    , `deleted_at`    DATETIME                         NULL
+);
