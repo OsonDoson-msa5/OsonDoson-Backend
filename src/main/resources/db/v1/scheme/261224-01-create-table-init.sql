@@ -10,7 +10,6 @@ CREATE TABLE IF NOT EXISTS users (
     , `email`         VARCHAR(100)                       NOT NULL
     , `password`      VARCHAR(255) COLLATE utf8mb4_bin   NOT NULL COMMENT '소셜 로그인 유저는 임의의 해시값 넣을 것'
     , `provider`      VARCHAR(10)                        NOT NULL DEFAULT 'NONE'
-    , `refresh_token` VARCHAR(500) COLLATE utf8mb4_bin   NULL
     , `is_withdraw`   BOOLEAN                            NOT NULL DEFAULT FALSE
     , `withdrawn_at`  DATETIME                           NULL
     , `created_at`    DATETIME                           NOT NULL DEFAULT CURRENT_TIMESTAMP

@@ -81,11 +81,3 @@ ALTER TABLE auth_sessions
 ALTER TABLE auth_sessions
     ADD CONSTRAINT fk_auth_sessions_profile
         FOREIGN KEY (`profile_id`) REFERENCES profiles (`id`);
-
--- ==========================================
--- 3. INDEX 설정
--- ==========================================
-
--- auth_sessions 조회 성능 최적화
-ALTER TABLE auth_sessions
-    ADD INDEX idx_auth_sessions_refresh_hash (`refresh_token`);
