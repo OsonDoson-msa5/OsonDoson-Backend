@@ -6,7 +6,7 @@ USE osondoson;
 
 -- 1. users (사용자)
 CREATE TABLE IF NOT EXISTS users (
-                                     `id`              BIGINT                             AUTO_INCREMENT PRIMARY KEY
+    `id`              BIGINT                             AUTO_INCREMENT PRIMARY KEY
     , `email`         VARCHAR(100)                       NOT NULL
     , `password`      VARCHAR(255) COLLATE utf8mb4_bin   NOT NULL COMMENT '소셜 로그인 유저는 임의의 해시값 넣을 것'
     , `provider`      VARCHAR(10)                        NOT NULL DEFAULT 'NONE'
@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS users (
 
 -- 2. profiles (프로필)
 CREATE TABLE IF NOT EXISTS profiles (
-                                        `id`             BIGINT      AUTO_INCREMENT PRIMARY KEY
+    `id`             BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `user_id`      BIGINT      NOT NULL
     , `profile_name` VARCHAR(50) NOT NULL
     , `is_withdraw`  BOOLEAN     NOT NULL DEFAULT FALSE
@@ -32,7 +32,7 @@ CREATE TABLE IF NOT EXISTS profiles (
 
 -- 3. homes (집/공간)
 CREATE TABLE IF NOT EXISTS homes (
-                                     `id`           BIGINT      AUTO_INCREMENT PRIMARY KEY
+    `id`           BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `profile_id` BIGINT      NOT NULL
     , `home_name`  VARCHAR(50) NOT NULL
     , `template`   VARCHAR(20) NOT NULL COMMENT '원룸, 사무실, 주택, 아파트 등'
@@ -43,7 +43,7 @@ CREATE TABLE IF NOT EXISTS homes (
 
 -- 4. rooms (방)
 CREATE TABLE IF NOT EXISTS rooms (
-                                     `id`           BIGINT      AUTO_INCREMENT PRIMARY KEY
+    `id`           BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `home_id`    BIGINT      NOT NULL
     , `room_name`  VARCHAR(50) NOT NULL
     , `grid_x`     INT         NOT NULL DEFAULT 0
@@ -57,7 +57,7 @@ CREATE TABLE IF NOT EXISTS rooms (
 
 -- 5. devices (실제 기기 및 가상 기기)
 CREATE TABLE IF NOT EXISTS devices (
-                                       `id`            BIGINT      AUTO_INCREMENT PRIMARY KEY
+    `id`            BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `room_id`     BIGINT      NOT NULL
     , `device_name` VARCHAR(50) NOT NULL
     , `type`        VARCHAR(20) NOT NULL
@@ -73,7 +73,7 @@ CREATE TABLE IF NOT EXISTS devices (
 
 -- 6. device_states (디바이스 상태)
 CREATE TABLE IF NOT EXISTS device_states (
-                                             `id`            BIGINT   AUTO_INCREMENT PRIMARY KEY
+    `id`            BIGINT   AUTO_INCREMENT PRIMARY KEY
     , `device_id`   BIGINT   NOT NULL
     , `power`       BOOLEAN  NOT NULL DEFAULT FALSE
     , `brightness`  INT      NULL
@@ -87,7 +87,7 @@ CREATE TABLE IF NOT EXISTS device_states (
 
 -- 7. schedules (스케줄/예약)
 CREATE TABLE IF NOT EXISTS schedules (
-                                         `id`            BIGINT      AUTO_INCREMENT PRIMARY KEY
+    `id`            BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `device_id`   BIGINT      NOT NULL
     , `profile_id`  BIGINT      NOT NULL COMMENT '예약을 등록한 프로필'
     , `run_time`    TIME        NOT NULL
@@ -101,7 +101,7 @@ CREATE TABLE IF NOT EXISTS schedules (
 
 -- 8. control_logs (제어 로그)
 CREATE TABLE IF NOT EXISTS control_logs (
-                                            `id`           BIGINT      AUTO_INCREMENT PRIMARY KEY
+    `id`           BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `device_id`  BIGINT      NOT NULL
     , `profile_id` BIGINT      NOT NULL
     , `via`        VARCHAR(20) NOT NULL COMMENT '제어 방식 구분'
@@ -113,7 +113,7 @@ CREATE TABLE IF NOT EXISTS control_logs (
 
 -- 9. sensor_readings (센서 측정 기록)
 CREATE TABLE IF NOT EXISTS sensor_readings (
-                                               `id`           BIGINT       AUTO_INCREMENT PRIMARY KEY
+    `id`           BIGINT       AUTO_INCREMENT PRIMARY KEY
     , `room_id`    BIGINT       NOT NULL
     , `temp`       DECIMAL(4,1) NULL
     , `humidity`   DECIMAL(4,1) NULL
@@ -124,7 +124,7 @@ CREATE TABLE IF NOT EXISTS sensor_readings (
 
 -- 10. alerts (알림)
 CREATE TABLE IF NOT EXISTS alerts (
-                                      `id`           BIGINT       AUTO_INCREMENT PRIMARY KEY
+    `id`           BIGINT       AUTO_INCREMENT PRIMARY KEY
     , `home_id`    BIGINT       NOT NULL
     , `type`       VARCHAR(20)  NOT NULL COMMENT '침입 감지, 기기 상태, 전력 사용량 초과, 예약 실행 완료, 시스템 알림'
     , `message`    VARCHAR(255) NOT NULL
