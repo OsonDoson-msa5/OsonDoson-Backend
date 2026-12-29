@@ -30,7 +30,7 @@ CREATE TABLE IF NOT EXISTS profiles (
 -- 3. homes (집/공간)
 CREATE TABLE IF NOT EXISTS homes (
     `id`           BIGINT      AUTO_INCREMENT PRIMARY KEY
-    , `profile_id` BIGINT      NOT NULL
+    , `user_id` BIGINT      NOT NULL
     , `home_name`  VARCHAR(50) NOT NULL
     , `template`   VARCHAR(20) NOT NULL COMMENT '원룸, 사무실, 주택, 아파트 등'
     , `created_at` DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP
