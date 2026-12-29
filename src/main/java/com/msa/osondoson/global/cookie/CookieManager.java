@@ -1,7 +1,7 @@
-package com.meerkatgram.v1.global.cookie;
+package com.msa.osondoson.global.cookie;
 
-import com.meerkatgram.v1.global.cookie.config.CookieProperties;
-import com.meerkatgram.v1.global.security.jwt.config.JwtProperties;
+import com.msa.osondoson.global.cookie.config.CookieProperties;
+import com.msa.osondoson.global.security.jwt.config.JwtProperties;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;

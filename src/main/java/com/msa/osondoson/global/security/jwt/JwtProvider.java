@@ -1,10 +1,10 @@
-package com.meerkatgram.v1.global.security.jwt;
+package com.msa.osondoson.global.security.jwt;
 
-import com.meerkatgram.v1.global.error.constant.CustomErrorCode;
-import com.meerkatgram.v1.global.error.custom.BusinessException;
-import com.meerkatgram.v1.global.security.constant.RolePolicy;
-import com.meerkatgram.v1.global.security.jwt.config.JwtProperties;
-import com.meerkatgram.v1.global.security.jwt.constant.TokenType;
+import com.msa.osondoson.global.error.constant.CustomErrorCode;
+import com.msa.osondoson.global.error.custom.BusinessException;
+import com.msa.osondoson.global.security.constant.RolePolicy;
+import com.msa.osondoson.global.security.jwt.config.JwtProperties;
+import com.msa.osondoson.global.security.jwt.constant.TokenType;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.ExpiredJwtException;
 import io.jsonwebtoken.JwtException;

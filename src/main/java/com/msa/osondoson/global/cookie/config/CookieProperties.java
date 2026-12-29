@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.cookie.config;
+package com.msa.osondoson.global.cookie.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

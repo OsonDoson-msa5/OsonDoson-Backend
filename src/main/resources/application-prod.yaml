@@ -1,0 +1,18 @@
+spring:
+  web:
+    error:
+      include-stacktrace: never
+      include-message: never
+
+logging:
+  level:
+    root: warn
+    com.msa.osondoson: error  # 내 패키지명으로 변경
+
+cors:
+  allowed-origins:
+    - https://example.com           # 배포한 화면 주소로 변경
+
+cookie:
+  secure: true
+  same-site: None

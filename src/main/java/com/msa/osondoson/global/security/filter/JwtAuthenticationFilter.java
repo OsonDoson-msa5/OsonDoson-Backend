@@ -1,11 +1,11 @@
-package com.meerkatgram.v1.global.security.filter;
+package com.msa.osondoson.global.security.filter;
 
-import com.meerkatgram.v1.global.error.constant.CustomErrorCode;
-import com.meerkatgram.v1.global.error.custom.BusinessException;
-import com.meerkatgram.v1.global.response.GlobalResponseDTO;
-import com.meerkatgram.v1.global.security.jwt.JwtPayloadDTO;
-import com.meerkatgram.v1.global.security.jwt.JwtProvider;
-import com.meerkatgram.v1.global.security.jwt.config.JwtProperties;
+import com.msa.osondoson.global.error.constant.CustomErrorCode;
+import com.msa.osondoson.global.error.custom.BusinessException;
+import com.msa.osondoson.global.response.GlobalResponseDTO;
+import com.msa.osondoson.global.security.jwt.JwtPayloadDTO;
+import com.msa.osondoson.global.security.jwt.JwtProvider;
+import com.msa.osondoson.global.security.jwt.config.JwtProperties;
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.http.HttpServletRequest;

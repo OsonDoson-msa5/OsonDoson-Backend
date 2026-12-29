@@ -1,8 +1,8 @@
-package com.meerkatgram.v1.global.error;
+package com.msa.osondoson.global.error;
 
-import com.meerkatgram.v1.global.error.constant.CustomErrorCode;
-import com.meerkatgram.v1.global.error.custom.BusinessException;
-import com.meerkatgram.v1.global.response.GlobalResponseDTO;
+import com.msa.osondoson.global.error.constant.CustomErrorCode;
+import com.msa.osondoson.global.error.custom.BusinessException;
+import com.msa.osondoson.global.response.GlobalResponseDTO;
 import lombok.extern.slf4j.Slf4j;
 import org.apache.tomcat.util.http.InvalidParameterException;
 import org.springframework.dao.DataAccessException;

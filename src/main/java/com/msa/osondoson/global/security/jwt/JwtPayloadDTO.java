@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.security.jwt;
+package com.msa.osondoson.global.security.jwt;
 
 import lombok.Builder;
 

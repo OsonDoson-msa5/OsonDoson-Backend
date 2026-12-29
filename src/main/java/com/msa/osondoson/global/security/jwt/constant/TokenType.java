@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.security.jwt.constant;
+package com.msa.osondoson.global.security.jwt.constant;
 
 public enum TokenType {
     ACCESS,

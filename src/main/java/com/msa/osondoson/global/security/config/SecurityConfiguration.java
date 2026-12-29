@@ -1,8 +1,8 @@
-package com.meerkatgram.v1.global.security.config;
+package com.msa.osondoson.global.security.config;
 
-import com.meerkatgram.v1.global.security.filter.JwtAuthenticationFilter;
-import com.meerkatgram.v1.global.security.jwt.JwtProvider;
-import com.meerkatgram.v1.global.security.jwt.config.JwtProperties;
+import com.msa.osondoson.global.security.filter.JwtAuthenticationFilter;
+import com.msa.osondoson.global.security.jwt.JwtProvider;
+import com.msa.osondoson.global.security.jwt.config.JwtProperties;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.Customizer;

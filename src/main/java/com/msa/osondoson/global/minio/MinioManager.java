@@ -1,9 +1,9 @@
-package com.meerkatgram.v1.global.minio;
+package com.msa.osondoson.global.minio;
 
-import com.meerkatgram.v1.global.error.constant.CustomErrorCode;
-import com.meerkatgram.v1.global.error.custom.BusinessException;
-import com.meerkatgram.v1.global.minio.config.MinioProperties;
-import com.meerkatgram.v1.global.minio.constant.ImageType;
+import com.msa.osondoson.global.error.constant.CustomErrorCode;
+import com.msa.osondoson.global.error.custom.BusinessException;
+import com.msa.osondoson.global.minio.config.MinioProperties;
+import com.msa.osondoson.global.minio.constant.ImageType;
 import io.minio.MinioClient;
 import io.minio.PutObjectArgs;
 import io.minio.StatObjectArgs;

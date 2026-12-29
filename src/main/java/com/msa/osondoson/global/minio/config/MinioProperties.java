@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.minio.config;
+package com.msa.osondoson.global.minio.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

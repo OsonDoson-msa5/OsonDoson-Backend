@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.security.jwt.config;
+package com.msa.osondoson.global.security.jwt.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

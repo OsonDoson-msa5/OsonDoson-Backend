@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.minio.constant;
+package com.msa.osondoson.global.minio.constant;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;

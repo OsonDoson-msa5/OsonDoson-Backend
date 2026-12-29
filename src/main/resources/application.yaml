@@ -11,6 +11,11 @@ spring:
     password: ${DB_PASSWORD}
     driver-class-name: com.mysql.cj.jdbc.Driver
 
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+
 mybatis:
   mapper-locations: classpath:mappers/**/*.xml
   configuration:
@@ -20,3 +25,29 @@ logging:
   level:
     root: info
     com.msa.osondoson: debug  # 내 패키지명으로 변경
+
+jwt:
+  issuer: team1@example.com         # 팀에 맞게 변경
+  type: JWT
+  access-token-expiry: 1800000      # 30분 (단위: 밀리초)
+  refresh-token-expiry: 604800000   # 7일 (단위: 밀리초)
+  header-key: Authorization
+  scheme: Bearer
+  secret: ${JWT_SECRET}
+
+cors:
+  allowed-origins:
+    - http://localhost:5173         # 화면 주소 (끝에 / 없이)
+
+cookie:
+  secure: false
+  same-site: Lax
+  refresh-token-name: refresh-token
+
+minio:
+  minio-endpoint: https://minio.api.meerkat.p-e.kr  # 강사 안내 (끝에 / 없이)
+  minio-bucket: msa5-team1                        # 강사 안내
+  minio-access-key: ${MINIO_ACCESS_KEY}
+  minio-secret-key: ${MINIO_SECRET_KEY}
+  minio-profile-path: /profiles              # 버킷 안의 저장 경로
+  minio-image-path: /images

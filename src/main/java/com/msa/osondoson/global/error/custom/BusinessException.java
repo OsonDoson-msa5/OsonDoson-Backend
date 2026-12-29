@@ -1,6 +1,6 @@
-package com.meerkatgram.v1.global.error.custom;
+package com.msa.osondoson.global.error.custom;
 
-import com.meerkatgram.v1.global.error.constant.CustomErrorCode;
+import com.msa.osondoson.global.error.constant.CustomErrorCode;
 import lombok.Getter;
 
 @Getter

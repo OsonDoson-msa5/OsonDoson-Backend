@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.error.constant;
+package com.msa.osondoson.global.error.constant;
 
 import lombok.Getter;
 import org.springframework.http.HttpStatus;

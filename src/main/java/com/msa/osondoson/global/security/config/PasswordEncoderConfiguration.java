@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.security.config;
+package com.msa.osondoson.global.security.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

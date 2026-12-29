@@ -1,4 +1,4 @@
-package com.meerkatgram.v1.global.security.constant;
+package com.msa.osondoson.global.security.constant;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;

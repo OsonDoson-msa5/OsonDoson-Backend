@@ -1,6 +1,6 @@
-package com.meerkatgram.v1.global.response;
+package com.msa.osondoson.global.response;
 
-import com.meerkatgram.v1.global.error.constant.CustomErrorCode;
+import com.msa.osondoson.global.error.constant.CustomErrorCode;
 
 public record GlobalResponseDTO<T>(
     String code,
