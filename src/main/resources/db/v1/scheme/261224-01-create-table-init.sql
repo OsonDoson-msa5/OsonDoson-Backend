@@ -10,7 +10,6 @@ CREATE TABLE IF NOT EXISTS users (
     , `email`         VARCHAR(100)                       NOT NULL
     , `password`      VARCHAR(255) COLLATE utf8mb4_bin   NOT NULL COMMENT '소셜 로그인 유저는 임의의 해시값 넣을 것'
     , `provider`      VARCHAR(10)                        NOT NULL DEFAULT 'NONE'
-    , `refresh_token` VARCHAR(500) COLLATE utf8mb4_bin   NULL
     , `is_withdraw`   BOOLEAN                            NOT NULL DEFAULT FALSE
     , `withdrawn_at`  DATETIME                           NULL
     , `created_at`    DATETIME                           NOT NULL DEFAULT CURRENT_TIMESTAMP
@@ -23,8 +22,6 @@ CREATE TABLE IF NOT EXISTS profiles (
     `id`             BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `user_id`      BIGINT      NOT NULL
     , `profile_name` VARCHAR(50) NOT NULL
-    , `is_withdraw`  BOOLEAN     NOT NULL DEFAULT FALSE
-    , `withdrawn_at` DATETIME    NULL
     , `created_at`   DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP
     , `updated_at`   DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
     , `deleted_at`   DATETIME    NULL
@@ -133,3 +130,18 @@ CREATE TABLE IF NOT EXISTS alerts (
     , `updated_at` DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
     , `deleted_at` DATETIME     NULL
     );
+
+-- 11. auth_sessions (기기별 인증 세션)
+CREATE TABLE IF NOT EXISTS auth_sessions (
+    `id`              BIGINT                           AUTO_INCREMENT PRIMARY KEY
+    , `user_id`       BIGINT                           NOT NULL
+    , `profile_id`    BIGINT                           NULL
+    , `refresh_token` VARCHAR(255) COLLATE utf8mb4_bin NOT NULL
+    , `device_name`   VARCHAR(100)                     NULL
+    , `remember_me`   BOOLEAN                          NOT NULL DEFAULT FALSE
+    , `token_version` INT                              NOT NULL DEFAULT 0
+    , `expires_at`    DATETIME                         NOT NULL
+    , `created_at`    DATETIME                         NOT NULL DEFAULT CURRENT_TIMESTAMP
+    , `updated_at`    DATETIME                         NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    , `deleted_at`    DATETIME                         NULL
+);

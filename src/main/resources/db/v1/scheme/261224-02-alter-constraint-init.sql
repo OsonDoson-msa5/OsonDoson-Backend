@@ -12,6 +12,10 @@ ALTER TABLE users
 ALTER TABLE device_states
     ADD CONSTRAINT uk_device_states_device_id UNIQUE (`device_id`);
 
+-- auth_sessions
+ALTER TABLE auth_sessions
+    ADD CONSTRAINT uk_auth_sessions_refresh_token UNIQUE (`refresh_token`);
+
 -- ==========================================
 -- 2. FOREIGN KEY 제약조건 설정
 -- ==========================================
@@ -68,3 +72,12 @@ ALTER TABLE sensor_readings
 ALTER TABLE alerts
     ADD CONSTRAINT fk_alerts_home
         FOREIGN KEY (`home_id`) REFERENCES homes (`id`);
+
+-- auth_sessions -> users, profiles
+ALTER TABLE auth_sessions
+    ADD CONSTRAINT fk_auth_sessions_user
+        FOREIGN KEY (`user_id`) REFERENCES users (`id`);
+
+ALTER TABLE auth_sessions
+    ADD CONSTRAINT fk_auth_sessions_profile
+        FOREIGN KEY (`profile_id`) REFERENCES profiles (`id`);
