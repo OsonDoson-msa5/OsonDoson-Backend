@@ -62,7 +62,10 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
                 Authentication authentication = new UsernamePasswordAuthenticationToken(
                     String.valueOf(jwtPayloadDTO.userId()),
                     null,
-                    List.of(new SimpleGrantedAuthority("ROLE_" + jwtPayloadDTO.role()))
+                    // 프로필 선택 전 토큰에는 role이 없으므로 권한을 부여하지 않음
+                    jwtPayloadDTO.role() == null
+                        ? List.of()
+                        : List.of(new SimpleGrantedAuthority("ROLE_" + jwtPayloadDTO.role()))
                 );
 
                 // Spring Security Context에 생성한 인증정보 저장

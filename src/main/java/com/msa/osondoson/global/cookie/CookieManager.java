@@ -27,8 +27,7 @@ public class CookieManager {
             cookieProperties.refreshTokenName(),
             refreshToken,
             jwtProperties.refreshTokenExpiry() / 1000,
-            // TODO: 로그아웃 요청에도 쿠키가 전송되도록 경로를 "/api/auth"로 변경
-            "/api/auth/reissue-token"
+            "/api/auth"
         );
     }
 
@@ -57,8 +56,7 @@ public class CookieManager {
      * @param response 레스폰스객체
      */
     public void removeRefreshToken(HttpServletResponse response) {
-        // TODO: setRefreshTokenCookie와 같은 경로("/api/auth")로 함께 변경
-        this.addCookie(response, cookieProperties.refreshTokenName(), null, 0, "/api/auth/reissue-token");
+        this.addCookie(response, cookieProperties.refreshTokenName(), null, 0, "/api/auth");
     }
 
     /**

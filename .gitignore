@@ -5,6 +5,7 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 .env
+logs/
 
 ### STS ###
 .apt_generated
@@ -36,3 +37,4 @@ out/
 
 ### VS Code ###
 .vscode/
+/src/main/resources/db/v1/dummy/261229-01-users-dummy.sql
