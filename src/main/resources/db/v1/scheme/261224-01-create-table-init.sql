@@ -22,6 +22,7 @@ CREATE TABLE IF NOT EXISTS profiles (
     `id`             BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `user_id`      BIGINT      NOT NULL
     , `profile_name` VARCHAR(50) NOT NULL
+    , `image_url`    VARCHAR(500) NULL COMMENT '비어 있으면 기본 이미지'
     , `created_at`   DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP
     , `updated_at`   DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
     , `deleted_at`   DATETIME    NULL

@@ -28,7 +28,7 @@ ALTER TABLE profiles
 -- homes -> users
 ALTER TABLE homes
     ADD CONSTRAINT fk_homes_user
-        FOREIGN KEY (`user_id`) REFERENCES profiles (`id`);
+        FOREIGN KEY (`user_id`) REFERENCES users (`id`);
 
 -- rooms -> homes
 ALTER TABLE rooms
