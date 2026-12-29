@@ -23,8 +23,6 @@ CREATE TABLE IF NOT EXISTS profiles (
     `id`             BIGINT      AUTO_INCREMENT PRIMARY KEY
     , `user_id`      BIGINT      NOT NULL
     , `profile_name` VARCHAR(50) NOT NULL
-    , `is_withdraw`  BOOLEAN     NOT NULL DEFAULT FALSE
-    , `withdrawn_at` DATETIME    NULL
     , `created_at`   DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP
     , `updated_at`   DATETIME    NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
     , `deleted_at`   DATETIME    NULL
