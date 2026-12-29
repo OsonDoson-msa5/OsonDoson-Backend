@@ -136,7 +136,7 @@ CREATE TABLE IF NOT EXISTS auth_sessions (
     `id`              BIGINT                           AUTO_INCREMENT PRIMARY KEY
     , `user_id`       BIGINT                           NOT NULL
     , `profile_id`    BIGINT                           NULL
-    , `refresh_token` VARCHAR(255) COLLATE utf8mb4_bin NOT NULL
+    , `refresh_token` VARCHAR(500) COLLATE utf8mb4_bin NOT NULL
     , `device_name`   VARCHAR(100)                     NULL
     , `remember_me`   BOOLEAN                          NOT NULL DEFAULT FALSE
     , `token_version` INT                              NOT NULL DEFAULT 0
